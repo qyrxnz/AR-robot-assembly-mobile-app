@@ -1,0 +1,32 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Style src="project:/Assets/ARManualStyles.uss" />
+    <ui:VisualElement name="StepScreen" class="screen">
+        <ui:VisualElement name="Header" class="header">
+            <ui:Button name="BtnBack" text="&lt;" class="chevron" style="background-color: transparent; border-width: 0; margin-left: 0; margin-right: 20px; color: #F0F0F0;" />
+            <ui:Label text="Demo Robot" name="ModelName" class="header-title" style="flex-grow: 1;" />
+            <ui:Label text="1 / 14" name="StepCounter" class="label-grey" />
+        </ui:VisualElement>
+        
+        <ui:VisualElement name="ARViewport" class="viewport-container">
+            <ui:VisualElement class="corner-bracket bracket-tl" />
+            <ui:VisualElement class="corner-bracket bracket-tr" />
+            <ui:VisualElement class="corner-bracket bracket-bl" />
+            <ui:VisualElement class="corner-bracket bracket-br" />
+            <ui:Label text="AR VIEW ACTIVE" class="label-grey" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="Instructions" style="padding: 0 20px; flex-grow: 1;">
+            <ui:VisualElement class="badge">
+                <ui:Label text="STEP 1" name="StepBadge" class="badge-text" />
+            </ui:VisualElement>
+            
+            <ui:Label text="Assembly Start" name="StepTitle" class="step-title" />
+            <ui:Label text="Tap 'Next Step' to begin the assembly process." name="StepDesc" class="label-grey" style="white-space: normal;" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="Footer" class="footer-nav">
+            <ui:Button name="BtnPrev" class="btn btn-dark" text="Prev" />
+            <ui:Button name="BtnNext" class="btn btn-cyan" text="Next Step" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/ARManualStyles.uss?fileID=7433441132597879392&amp;guid=5d051a657f4cacc48b4d91a705497566&amp;type=3#ARManualStyles"/>
+    <ui:VisualElement name="ARStepScreen" class="screen-transparent">
+        <ui:VisualElement class="ar-header">
+            <ui:Button name="BtnBack" text="&lt;" class="chevron" style="background-color: transparent; border-width: 0; color: rgb(240, 240, 240); margin-left: 0;"/>
+            <ui:Label text="Demo Robot" name="ModelName" class="ar-header-title"/>
+            <ui:Label text="Step 1 / 14" name="StepCounter" class="label-grey" style="font-size: 12px; margin-left: 0;"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="ar-frame"/>
+        <ui:VisualElement class="component-card" style="width: 120px; height: 120px;">
+            <ui:VisualElement name="CompIcon" class="icon-placeholder" style="width: 100%; height: 100%; margin-right: 0;"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="ar-footer">
+            <ui:Button name="BtnPrev" text="Prev" class="btn-ar btn-ar-dark"/>
+            <ui:Button name="BtnNext" text="Next Step" class="btn-ar btn-ar-cyan"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="FinishPopup" class="popup-overlay" style="display: none;">
+            <ui:VisualElement class="popup-content">
+                <ui:Label text="Assembly Finished!" class="popup-title"/>
+                <ui:Label text="What would you like to do next?" class="popup-msg"/>
+                <ui:VisualElement class="popup-buttons">
+                    <ui:Button name="BtnRestart" text="Start Again" class="btn btn-dark" style="margin-right: 0; margin-bottom: 10px; width: 100%;"/>
+                    <ui:Button name="BtnGoHome" text="Return to Home" class="btn btn-cyan" style="width: 100%;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

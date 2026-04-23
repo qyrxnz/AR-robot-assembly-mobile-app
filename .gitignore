@@ -1,0 +1,9 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Uu]serSettings/
+/[Ll]ogs/
+/.utmp/
+*.apk
+*.csproj
+*.sln

@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Style src="project:/Assets/ARManualStyles.uss" />
+    <ui:VisualElement name="HomeScreen" class="screen">
+        <ui:VisualElement name="Header" class="header">
+            <ui:VisualElement class="cyan-dot" />
+            <ui:Label text="AR Assembly Manual" class="header-title" />
+        </ui:VisualElement>
+        
+        <ui:ScrollView name="ModelList" style="flex-grow: 1;">
+            <ui:Button name="Card1" class="card" style="background-color: #141414;">
+                <ui:VisualElement class="icon-placeholder home-icon" />
+                <ui:VisualElement class="card-content">
+                    <ui:Label text="Demo Robot" class="robot-name" />
+                    <ui:Label text="-- steps" name="TotalStepsLabel" class="step-meta" />
+                    <ui:VisualElement class="progress-bar-bg">
+                        <ui:VisualElement class="progress-fill" style="width: 0%;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label text="&gt;" class="chevron" />
+            </ui:Button>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>
